@@ -1,7 +1,7 @@
 # repository: https://github.com/theBGuy/GitDesktop
 cask "gitdesktop" do
-  version "0.17.0"
-  sha256 "3190b1a1185c1dd45127f824b26c5d15007c59ecb6a789429c2af1b8e2a45e1a"
+  version "0.17.1"
+  sha256 "8e4606b387ba624347dddfc71308e53eed325e530ccc69718e129399433b823f"
 
   url "https://github.com/theBGuy/GitDesktop/releases/download/v#{version}/GitDesktop_#{version}_universal.dmg"
   name "GitDesktop"
