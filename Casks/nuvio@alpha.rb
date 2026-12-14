@@ -2,9 +2,9 @@
 cask "nuvio@alpha" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.1.42-alpha"
-  sha256 arm:   "f8fc3e684bcc2c2fb03228b21bf7970143a50f80c9fd1df5ea90264b1508e85f",
-         intel: "ee8e51fea11b9dd6d6f1ce51577452530817bfa84af28aadba6678bbecce778d"
+  version "0.1.43-beta"
+  sha256 arm:   "84da4b60d5efe86811d7b31c538a9c40e2665505cf21f525f040d5d6e966da2d",
+         intel: "dd6fe566525c598742a2ba4a014cca88d07202f81c1213a4519601d5b92e6e72"
 
   url "https://github.com/NuvioMedia/NuvioDesktop/releases/download/#{version}/Nuvio-macOS-#{arch}-#{version}.dmg"
   name "Nuvio Alpha"
