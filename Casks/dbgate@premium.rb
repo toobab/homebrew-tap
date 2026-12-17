@@ -1,9 +1,9 @@
 cask "dbgate@premium" do
   arch arm: "arm64", intel: "x64"
 
-  version "7.3.7"
-  sha256 arm:   "85e9059ee94aacb42396fd0e32e8ba20b1634546ba7c6a5b74b107ec3aa24264",
-         intel: "7a15c2a2648a4500a9ce02d8a6abf60bf6f0dbef80e3bb732dba18f8af8c416e"
+  version "7.4.0"
+  sha256 arm:   "3d6019ddc75bb90a6bd095123413a2d10caa4e6760d72ef0cda5f091887341e8",
+         intel: "8c6bb0e487f46df72a7747c6a0370cdd8d48df6574403d40d792b877283153ac"
 
   url "https://github.com/dbgate/dbgate/releases/download/v#{version}/dbgate-premium-#{version}-mac_#{arch}.dmg"
   name "DbGate Premium"
