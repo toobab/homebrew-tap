@@ -1,7 +1,7 @@
 # repository: https://github.com/omlahore/RemoveMacAI
 cask "removemacai" do
-  version "1.4.0"
-  sha256 "817c952384c0bdf2d5e1f2e78cffb449a0df753ed0b3c4e0317c928156645672"
+  version "1.4.2"
+  sha256 "79433c595c24b13e1593f36fae95413f79b496254185f894ca59ad803f9c4b9d"
 
   url "https://github.com/omlahore/RemoveMacAI/releases/download/v#{version}/RemoveMacAI.zip"
   name "RemoveMacAI"
